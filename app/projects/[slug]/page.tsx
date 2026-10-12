@@ -103,11 +103,6 @@ export default async function ProjectPage({ params }: { params: Params }) {
 
       <div className="flex flex-col gap-6">
         <p className="text-lg leading-[1.4] text-body">{renderInline(project.body)}</p>
-        {!project.caseStudyCta && project.caseStudyComingSoon && (
-          <div className="self-start">
-            <Button disabled>Case study coming soon</Button>
-          </div>
-        )}
         {project.caseStudyCta && (
           <div className="self-start">
             <Button href={project.caseStudyCta.href} external={project.caseStudyCta.external}>

@@ -27,7 +27,11 @@ export const projects: Project[] = [
       height: 1800,
       caption: "NLQ is a new feature in Pienso Explore that lets users ask questions about their documents.",
     },
-    caseStudyComingSoon: true,
+    caseStudyCta: {
+      label: "Read case study",
+      href: "https://www.figma.com/deck/9VRj7YDHc35insiIpw6fw2/Pienso-NLQ-Case-Study?node-id=0-1&t=mHoDmX4s4YHYEaxp-1",
+      external: true,
+    },
     hero: {
       alt: "NLQ query template and document-supported response panel",
       artwork: {
