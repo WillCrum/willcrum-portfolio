@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 1200, 2400],
     imageSizes: [],
     qualities: [75, 90],
+    // No local path may go through /_next/image, so old links cannot use quota.
+    localPatterns: [],
   },
   async redirects() {
     return [
