@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Serve pre-generated files (scripts/optimize-images.mjs) instead of
+    // Vercel's image optimizer, which has a metered free tier.
+    loader: "custom",
+    loaderFile: "./lib/imageLoader.ts",
+    deviceSizes: [640, 1200, 2400],
+    imageSizes: [],
     qualities: [75, 90],
   },
   async redirects() {

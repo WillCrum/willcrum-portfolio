@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import imageLoader from "@/lib/imageLoader";
 
 export function HeroVideo({
   video,
@@ -46,7 +47,7 @@ export function HeroVideo({
     <div className="overflow-hidden rounded-[8px]">
       <video
         src={video.url}
-        poster={video.poster}
+        poster={imageLoader({ src: video.poster, width: 2400 })}
         autoPlay
         muted
         loop
