@@ -24,6 +24,9 @@ export const decks = {
   "extraction-demo": {
     file: "Pienso Extraction Demo Case Study.pdf",
     figmaId: "8v5EUyaPZdJariwZpRokns",
+    redirects: {
+      "https://www.figma.com/slides/aYHTezXVEryl6viw3LTlcN": "/slides/extraction-mockups",
+    },
   },
   reskin: {
     file: "Pienso Reskin Case Study.pdf",
@@ -37,5 +40,9 @@ export const decks = {
   "nlq-data-context": {
     file: "Pienso – Data Context & NLQ.pdf",
     figmaId: "rcIfCxQv3khykyivRHNydG",
+  },
+  "extraction-mockups": {
+    file: "Pienso Extraction Demo – Mock-ups.pdf",
+    figmaId: "aYHTezXVEryl6viw3LTlcN",
   },
 };

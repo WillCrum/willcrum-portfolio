@@ -3,11 +3,11 @@
   "aspect": 1.7777777777777777,
   "slides": [
     {
-      "text": "Pienso Sep 2024 – Dec 2025\nPienso\n\nReskin\nUI UX design systems leadership\nTeam\nDesign Will Crum (UX lead), \nEnnio Dybelli (UI lead), Sonia Wu (UX)\n\nDevelopment Brian Cort\niens",
+      "text": "Pienso Sep 2024 – Dec 2025\nPienso\nReskin\nUI UX design systems leadership\nTeam\nDesign Will Crum (UX lead),\nEnnio Dybelli (UI lead), Sonia Wu (UX)\nDevelopment Brian Cort\npienso.com",
       "links": []
     },
     {
-      "text": "Pienso Sep 2024 – Dec 2025\nPienso Reskin\nA comprehensive platform overhaul\nthat’s more than skin-deep\nUX design systems leadership\neam\nDesign Will Crum (UX lead), \nEnnio Dybelli (UI lead), Sonia Wu (UX)\n\nDevelopment Brian Cort\nhallenes\nPl atform sprawl – We had 20+ pages\nand 7 principal features to redesign,\nwith more on the way.\nUX baggage – Interaction and\nhierarchy inconsistencies had\ncropped up over the years.\n\nOpen-ended scope – Anything short\nof back-end refactoring was on the\ntable. Where do we draw the line?\nackround\nWe’d never had a formal design system.\nUX baggage had piled up, the app\nlooked dated, and UI dev work was slow.\nective\nDevelop a custom design system to\nstandardize our UX, refresh our UI, and\nfuture-proof our brief-to-build process\nrocess\nUX audit – We reviewed every page\nand listed every pain point.\n\nScope triage – We sorted our\nrecommendations into four tiers of\ncomplexity. Tier 4 was off limits.\n\nDivide & design – Ennio built the\ncomponent library, and Sonia and I\ntested it while redesigning pages.\nConstant reviews kept us in sync.\nutcomes\nT otal app redesign – Comprehensive\nmock-ups of the entire platform, UX-\nrefined and UI-refreshed\n\nFrom brief to dev, standardized –\nWe’d built our own UI library, with\nguidelines. And a component library\nin Storybook for faster dev work.\nKeep reading ->",
+      "text": "Pienso Sep 2024 – Dec 2025\nPienso Reskin\nA comprehensive platform overhaul\nthat’s more than skin-deep\nUX design systems leadership\nTeam\nDesign Will Crum (UX lead),\nEnnio Dybelli (UI lead), Sonia Wu (UX)\nDevelopment Brian Cort\nChallenges\nPl atform sprawl – We had 20+ pages\nand 7 principal features to redesign,\nwith more on the way.\nUX baggage – Interaction and\nhierarchy inconsistencies had\ncropped up over the years.\nOpen-ended scope – Anything short\nof back-end refactoring was on the\ntable. Where do we draw the line?\nBackground\nWe’d never had a formal design system.\nUX baggage had piled up, the app\nlooked dated, and UI dev work was slow.\nObjective\nDevelop a custom design system to\nstandardize our UX, refresh our UI, and\nfuture-proof our brief-to-build process\nProcess\nUX audit – We reviewed every page\nand listed every pain point.\nScope triage – We sorted our\nrecommendations into four tiers of\ncomplexity. Tier 4 was off limits.\nDivide & design – Ennio built the\ncomponent library, and Sonia and I\ntested it while redesigning pages.\nConstant reviews kept us in sync.\nOutcomes\nT otal app redesign – Comprehensive\nmock-ups of the entire platform, UX-\nrefined and UI-refreshed\nFrom brief to dev, standardized –\nWe’d built our own UI library, with\nguidelines. And a component library\nin Storybook for faster dev work.\nKeep reading ->",
       "links": [
         {
           "slide": 3,
@@ -22,11 +22,11 @@
       ]
     },
     {
-      "text": "ienso\nRationale\nEditing-down\n\nGeneral purpose UI kits are inherently massive, and\nneed to be pruned back to suit your product. This can\nlead to UX redundancies we don’t want or need.\nScaling-up\n\nStarting from zero means your system only includes\nelements relevant to your product. And when the goal is\nto standardize UX patterns, less is more.\nDescription-based naming\n\nFor the same reason, default token- and component-\nnames are general purpose, which can confuse in\nutilization.\nFunction-based naming\n\nA taxonomy based on your UX is easier to use and\neventually update (e.g. [primary-action] vs [bright-\ngreen]).\nScaling concerns\n\nAs the product grows, do we return to the components\nwe’d pruned? What if the original UI has updated — or\neven worse, is no longer supported?\nScales with you\n\nAdd and revisit tokens, components, and patterns on\nyour own terms and your own time.",
+      "text": "Pienso Reskin\nRationale\nEditing-down\nGeneral purpose UI kits are inherently massive, and\nneed to be pruned back to suit your product. This can\nlead to UX redundancies we don’t want or need.\nScaling-up\nStarting from zero means your system only includes\nelements relevant to your product. And when the goal is\nto standardize UX patterns, less is more.\nDescription-based naming\nFor the same reason, default token- and component-\nnames are general purpose, which can confuse in\nutilization.\nFunction-based naming\nA taxonomy based on your UX is easier to use and\neventually update (e.g. [primary-action] vs [bright-\ngreen]).\nScaling concerns\nAs the product grows, do we return to the components\nwe’d pruned? What if the original UI has updated — or\neven worse, is no longer supported?\nScales with you\nAdd and revisit tokens, components, and patterns on\nyour own terms and your own time.",
       "links": []
     },
     {
-      "text": "UX audit\nThis started with a 1-week\nasynchronous “pain point collection.” I\nfacilitated, but wanted Sonia & Ennio’s\nunfiltered impressions.\n\n\nThen we aligned on our feedback and\ntriaged it into scope tiers.\n\n\nAfter a sync with leadership, it was\ntime to divide and conquer.\nSee our redesign planning FigJam here ↗",
+      "text": "UX audit\nThis started with a 1-week\nasynchronous “pain point collection.” I\nfacilitated, but wanted Sonia & Ennio’s\nunfiltered impressions.\nThen we aligned on our feedback and\ntriaged it into scope tiers.\nAfter a sync with leadership, it was\ntime to divide and conquer.\nSee our redesign planning FigJam here ↗",
       "links": [
         {
           "href": "https://www.figma.com/board/92sGQXd8uJixuN5TzS69PE/Pienso--Redesign-Planning?node-id=0-1&t=zqwLUOhkNnQWHYhU-1",
@@ -44,29 +44,19 @@
       "links": []
     },
     {
-      "text": "Pienso Reskin\nPlatform redesign\ne eie eesine ee e se e inie ees\nseens n ness e ses se e ee",
-      "links": [
-        {
-          "href": "https://www.figma.com/slides/MAhFYO05TiSSjdIfKGNUsx",
-          "box": [
-            22.31,
-            18.82,
-            9.41,
-            2.35
-          ]
-        }
-      ]
-    },
-    {
-      "text": "Pienso Reskin\nDesign system\nn e nni i ne i n esnin se ieines\ne e ee e ees",
+      "text": "Pienso Reskin\nPlatform redesign\nWe collectively redesigned every page state of the platform — all 7 principle features, 24\nscreens, and countless page states.",
       "links": []
     },
     {
-      "text": "Pienso Reskin\nComponent library\nin i s iie in s se n nen i",
+      "text": "Pienso Reskin\nDesign system\nWe built a new UI library and corresponding usage guidelines that would power\nhow we created future features.",
       "links": []
     },
     {
-      "text": "Pienso Reskin\nNew feature development, enabled\nin ooki onn cre or enenc o esin ne ro scrc\nSee process ->",
+      "text": "Pienso Reskin\nComponent library\nFinally, it was codified in Storybook as our shared ground-truth component library.",
+      "links": []
+    },
+    {
+      "text": "Pienso Reskin\nNew feature development, enabled\nHaving a UI toolkit on-hand curbed our tendency to design new UI from scratch.\nSee process ->",
       "links": [
         {
           "slide": 10,
@@ -81,7 +71,7 @@
       ]
     },
     {
-      "text": "iens\nRedesigning Fingerprinting\n✸ Feature focus ✸\nPaper prototyping is a fast (and fun) way to iterate on layout hierarchy\nRearranging, rewriting, streamlining,\nconsolidating, discarding...\nFingerprinting, an interactive model-\ntraining UI, was Pienso’s first flagship\nfeature. But the workspace had grown\nnon-linearly, and its UX was tangled.\n\n\nBut the platform redesign was the perfect\nopportunity to smooth it all out. See redesign wireframing here ↗",
+      "text": "Pienso Reskin\nRedesigning Fingerprinting\n✸ Feature focus ✸\nPaper prototyping is a fast (and fun) way to iterate on layout hierarchy\nRearranging, rewriting, streamlining,\nconsolidating, discarding...\nFingerprinting, an interactive model-\ntraining UI, was Pienso’s first flagship\nfeature. But the workspace had grown\nnon-linearly, and its UX was tangled.\nBut the platform redesign was the perfect\nopportunity to smooth it all out. See redesign wireframing here ↗",
       "links": [
         {
           "href": "https://www.figma.com/board/92sGQXd8uJixuN5TzS69PE?node-id=1-1732#1715878998",
@@ -95,11 +85,11 @@
       ]
     },
     {
-      "text": "iens\nRedesigning Fingerprinting ✸ Feature focus ✸\nindin\ni ne\ns i\nd\ni n\ne in\ningein se\nen",
+      "text": "Pienso Reskin\nRedesigning Fingerprinting\nWayfinding\nTopic counter\ns i\nd\ni n\nText format options\nFingerprint scores\nen",
       "links": []
     },
     {
-      "text": "iens\nRedesigning Fingerprinting ✸ Feature focus ✸\nindin\nis ne\nd\ni n\ni i\ne in\ningein se\nede",
+      "text": "Pienso Reskin\nRedesigning Fingerprinting ✸ Feature focus ✸\nWayfinding\nTopics counter\nd\ni n\ni i\n- Text format options\nFingerprint scores\nDoc reader",
       "links": []
     }
   ]

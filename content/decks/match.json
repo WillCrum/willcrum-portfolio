@@ -3,11 +3,11 @@
   "aspect": 1.7777777777777777,
   "slides": [
     {
-      "text": "Pienso May 2022 – Dec 2024\nPienso\n\nMatch\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\n\nDevelopment Brian Cort, Felipe Balduino Cassar\niensc",
+      "text": "Pienso May 2022 – Dec 2024\nPienso\nMatch\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\nDevelopment Brian Cort, Felipe Balduino Cassar\npienso.com",
       "links": []
     },
     {
-      "text": "Pienso May 2022 – Dec 2024\nPienso Match\nPowerful text search that matches\nmeaning, not just key words\nUI UX AI/ML 0→1\neam\nDesign Will Crum\n\nDevelopment Brian Cort, \nFelipe Balduino Cassar\nhallenges\nO pen-ended brief – We were testing\ntech, not solving a user problem\n\nHidden complexity – Everyone knows\ntext search, but no one knows vector\ndistance. Should they?\n\nDistractGPT – When ChatGPT came\nout, leadership’s vision for Explore’s\nUX was shaken.\nackground\nWe were testing out a new architecture\nfor training-free, “zero-shot” text\nclassification — and it needed a UI.\njectie\nDevelop the MVP for Explore, a\ndocument discovery tool built on a\nvector embedding-based architecture of\nsemantic similarity.\nutcomes\nAdvanced but accessible – It let\nusers compose complex queries, but\nkept results digestible.\n\nA testable MVP – The search UX was\ncrucial to understanding and\ndebugging LLM vector embedding.\n\nUser adoption – Existing customers\nused it to quickly query last week’s\ncustomer calls for new issues \nProcess\nThis was a 0-1 flagship feature MVP\nstand-up. Briefed in May 2022, MVP in\ndev by EOY, with continued refinements\ninto 2024, juggled with other priorities.\nKeep reading ->",
+      "text": "Pienso May 2022 – Dec 2024\nPienso Match\nPowerful text search that matches\nmeaning, not just key words\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\nDevelopment Brian Cort,\nFelipe Balduino Cassar\nChallenges\nO pen-ended brief – We were testing\ntech, not solving a user problem\nHidden complexity – Everyone knows\ntext search, but no one knows vector\ndistance. Should they?\nDistractGPT – When ChatGPT came\nout, leadership’s vision for Explore’s\nUX was shaken.\nBackground\nWe were testing out a new architecture\nfor training-free, “zero-shot” text\nclassification — and it needed a UI.\nObjective\nDevelop the MVP for Explore, a\ndocument discovery tool built on a\nvector embedding-based architecture of\nsemantic similarity.\nOutcomes\nAdvanced but accessible – It let\nusers compose complex queries, but\nkept results digestible.\nA testable MVP – The search UX was\ncrucial to understanding and\ndebugging LLM vector embedding.\nUser adoption – Existing customers\nused it to quickly query last week’s\ncustomer calls for new issues\nProcess\nThis was a 0-1 flagship feature MVP\nstand-up. Briefed in May 2022, MVP in\ndev by EOY, with continued refinements\ninto 2024, juggled with other priorities.\nKeep reading → eally terrif",
       "links": [
         {
           "slide": 3,
@@ -22,15 +22,15 @@
       ]
     },
     {
-      "text": "Pienso Match\nCutline slider ✸ Feature focus ✸\nWe iterated extensively on how to show match count at different vector distances. The result\nwas the cutline slider, which lets users decide where a query’s matches are no longer relevant.\nV1: Phrase match selection V2: Basic phrase sliders\nIn the first UX, the user reads through the phrase\nmatches, then choose where things lose relevance.\n\n\n→ This offered slow, granular control... but only that.\nWe added an incremented ‘slider’ to break the matches\ninto ‘chunks’ to quickly click between.\n \n→ Now cutlining was fast, but opaque. How many many\nmatches are in each chunk? Plus, we were noticing\npoor performance for exact keyword matches...\nV3: Hybrid histogram sliders\nWe updated the back-end to improve keyword matches,\nmapped this hybrid search to a the slider’s increments\n(exact, very similar, and semantic), and added histograms\nand tooltips to the UI to quantify the segments.\n→ There’s still room to refine this — the right-most\nsegments are rarely populated, due to match count limits.\nBut it’s easier and more informative than ever before!",
+      "text": "Pienso Match\nCutline slider ✸ Feature focus ✸\nWe iterated extensively on how to show match count at different vector distances. The result\nwas the cutline slider, which lets users decide where a query’s matches are no longer relevant.\nV1: Phrase match selection V2: Basic phrase sliders\nIn the first UX, the user reads through the phrase\nmatches, then choose where things lose relevance.\n→ This offered slow, granular control... but only that.\nWe added an incremented ‘slider’ to break the matches\ninto ‘chunks’ to quickly click between.\n→ Now cutlining was fast, but opaque. How many many\nmatches are in each chunk? Plus, we were noticing\npoor performance for exact keyword matches...\nV3: Hybrid histogram sliders\nWe updated the back-end to improve keyword matches,\nmapped this hybrid search to a the slider’s increments\n(exact, very similar, and semantic), and added histograms\nand tooltips to the UI to quantify the segments.\n→ There’s still room to refine this — the right-most\nsegments are rarely populated, due to match count limits.\nBut it’s easier and more informative than ever before!",
       "links": []
     },
     {
-      "text": "Pienso Match\nAdvanced querying & relative relevance\nMatch t cat c that c t c\ncat hch c th hch tac ct\nth a cat t at ac h\na t t th tac at hch atch t a h ct\nExample phrases\n\nA search can include multiple\nqueries. Each gets its own color-\ncoded list of phrases matches.\nCutline sliders\n\nUsed to set the distance past which\nmatch results are no longer shown\nor counted.\nRug plot\n\nAll the matched sentences, plotted from most\nto least relevant, left-to-right\nPhrase matches\n\nThe sentences that matched your queries\nMini-plot\n\nShows an individual phrase match’s ‘distance,’\nlinked with the rug plot above",
+      "text": "Pienso Match\nAdvanced querying & relative relevance\nMatch lets users create complex queries that include multiple example phrases. Color-coding\nindicates which phrase matches correspond with which query. Distance — reflected in\ncutlines, the rug plot, and mini-plots — indicates results' relative relevance. The cutline\nsliders are used to set the distance past which match results are no longer shown or counted.\nExample phrases\nA search can include multiple\nqueries. Each gets its own color-\ncoded list of phrases matches.\nCutline sliders\nUsed to set the distance past which\nmatch results are no longer shown\nor counted.\nRug plot\nAll the matched sentences, plotted from most\nto least relevant, left-to-right\nPhrase matches\nThe sentences that matched your queries\nMini-plot\nShows an individual phrase match’s ‘distance,’\nlinked with the rug plot above",
       "links": []
     },
     {
-      "text": "Pienso Match\nFeature overview\nct th ach a t ct t a aat th ct\na t t atch t act h\nTopics\n\nEach search is a rename-\nable topic. Access/create\nother topics from here.\nVector search\n\nType a phrase or select a\nsentence that exemplifies\na topic; Pienso will find\nsentences with similar\nmeaning.\nampe phrases\n\nA search can include\nmultiple ueries. Each gets\nits own color-coded list of\nphrases matches.\nutine siers\n\nsed to set the distance past\nwhich match results are no\nlonger shown or counted.\nPhrase matches\n\nThe sentences that\nmatched your ueries\nu po\nAll the matched sentences\nplotted from most to least\nreleant left-to-right\nDocument view\n\nSee a matched sentence in\nits full context\nDocument matches\n\nThe documents containing\nthe matched sentences\ninipo\nShows an indiidual phrase\nmatchs distance lined\nwith the pot aboe",
+      "text": "Pienso Match\nFeature overview\nCollectively, these search and filtering controls let users probe and navigate their documents\nby meaning, not just keywords. Watch it in action here.\nTopics\nEach search is a rename-\nable topic. Access/create\nother topics from here.\nVector search\nType a phrase or select a\nsentence that exemplifies\na topic; Pienso will find\nsentences with similar\nmeaning.\nExample phrases\nA search can include\nmultiple queries. Each gets\nits own color-coded list of\nphrases matches.\nCutline sliders -\nUsed to set the distance past\nwhich match results are no\nlonger shown or counted.\nPhrase matches\nThe sentences that\nmatched your queries\nRug plot\nAll the matched sentences\nplotted from most to least\nrelevant, left-to-right\nDocument view\nSee a matched sentence in\nits full context\nDocument matches\nThe documents containing\nthe matched sentences\n• Mini-plot\nShows an individual phrase\nmatch's 'distance, linked\nwith the rug plot above",
       "links": [
         {
           "href": "https://vimeo.com/1068456839/f63284ef2d?share=copy",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "text": "Pienso Match\nUX flow: Overview\nSemantic matches happen at the sentence-level, which reuires a “vector embedding” pre-\nprocessing step. Once embedded, the sentences can be plotted and searched by similarity.\nSentence embedding Exploration creation\nBefore a data set can be vector searched, sentences are\n“embedded” via an LLM.\nOnce embedded, select the data set you want to\ninvestigate and start exploring.\nQuery construction\nType in a word, phrase, or sentence. Documents will re-\nrank based on semantic similarity. Combine multiple\nexample phrases to create a nuanced “topic.”\nSee process ->",
+      "text": "Pienso Match\nUX flow: Overview\nSemantic matches happen at the sentence-level, which requires a \"vector embedding\" pre-\nprocessing step. Once embedded, the sentences can be plotted and searched by similarity.\nSentence embedding Exploration creation\nBefore a data set can be vector searched, sentences are\n“embedded” via an LLM.\nOnce embedded, select the data set you want to\ninvestigate and start exploring.\nQuery construction\nType in a word, phrase, or sentence. Documents will re-\nrank based on semantic similarity. Combine multiple\nexample phrases to create a nuanced “topic.”\nSee process ->",
       "links": [
         {
           "href": "https://en.wikipedia.org/wiki/Word_embedding",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "text": "Pienso Match\nUX flow: Sentence embedding\na ata t ca ach t ct t th M\nach tc aat a tt a a h a th\natc tac t a t tc t c a a ct th\nta atc ac\nData pre-processing\nWhen a data set is sent from Pienso Ingest to Explore, it undergoes this\n“vector embedding” step — which can take a few minutes.\nSemantic space\nHere’s an example of a hypothetical 3-axis semantic space where\nsome sentences are more similar than others.",
+      "text": "Pienso Match\nUX flow: Sentence embedding\nBefore a data set can be searched, its documents must be \"embedded\" in the LLM:\neach sentence is evaluated and plotted on 768 axes of meaning. This enables the\nsemantic distance between any two sentences to be described as a 'vector' in this\nmultidimensional semantic space.\nData pre-processing\nWhen a data set is sent from Pienso Ingest to Explore, it undergoes this\n“vector embedding” step — which can take a few minutes.\nSemantic space\nHere’s an example of a hypothetical 3-axis semantic space where\nsome sentences are more similar than others.",
       "links": [
         {
           "href": "https://en.wikipedia.org/wiki/Word_embedding",
@@ -91,35 +91,35 @@
       ]
     },
     {
-      "text": "Pienso Match\nUX flow: Exploration creation\nat at c hch ata t t a",
+      "text": "Pienso Match\nUX flow: Exploration creation\nCreate your exploration, pick which data set(s) you'd like to explore, and go.",
       "links": []
     },
     {
-      "text": "Pienso Match\nUX flow: Querying\na ha tc that hat t\na ha a t th t at Match at t\nAutocomplete or free query\nSubmit your query as typed, or choose from the autocomplete list, which\nis populated by sentences in your data set.\n‘Phrase Matches’ list\nExpand the panel to see the individual sentences that matched with your\nquery, ranked by similarity.",
+      "text": "Pienso Match\nUX flow: Querying\nType in a word, phrase, or sentence that exemplifies what you're looking for. But\nexample phrases are just the first part of Match's feature set.\nAutocomplete or free query\nSubmit your query as typed, or choose from the autocomplete list, which\nis populated by sentences in your data set.\n‘Phrase Matches’ list\nExpand the panel to see the individual sentences that matched with your\nquery, ranked by similarity.",
       "links": []
     },
     {
-      "text": "Pienso Match\nUX flow: Advanced querying\nca cat ac tc c t a ha a\nt h ct ach t atch\nComplex querying\nCombine multiple queries in a single topic. Use the Venn Diagram button\nto set whether a document should include sentences that match both\nqueries, or either.\nCutlines\nAdjust the slider to set the vector distance where sentences are no\nlonger a match. Verbatim matches are in the first increment, with\nincreasingly indirect matches further out.",
+      "text": "Pienso Match\nUX flow: Advanced querying\nUsers can create nuanced topics by combining multiple example phrases and\nfine-tuning how selectively each one is used to match.\nComplex querying\nCombine multiple queries in a single topic. Use the Venn Diagram button\nto set whether a document should include sentences that match both\nqueries, or either.\nCutlines\nAdjust the slider to set the vector distance where sentences are no\nlonger a match. Verbatim matches are in the first increment, with\nincreasingly indirect matches further out.",
       "links": []
     },
     {
-      "text": "Pienso Match\nTimeline\nMatch oc tat ot th av a o a\ncot th hht a coaoatv t\nt t oth at tatv too ot\nMa 2022\nDesign briefed on vector search,\na new technology and UI need\nNov 2022\nChatGPT comes out\nMa 202\nMVP built\n2022\nBack-end development\nunderway\nc 2022\nMVP UX established\n202\nPomtacto a es\na taes ot\nMa 202\nAnd/or toggle implemented\nc 202\nHybrid search\nimplemented",
+      "text": "Pienso Matchi\nTimeline\nMatch's design process started out with expansive and open-ended sketching and\ncot th hht a coaoatv t\nt t oth at tatv too ot\nMay: 2022\nDesign briefed on vector search,\na new technology and UI need\nNov 2022\nChatGPT comes out\nMay 2023\nMVP built\nJun 2022\nBack-end development\nunderway\nDec 2022\nMVP UX established\nJune 2023\nPromptFactory and NLQ design/\nplanning takes priority\nMay 2024\nAnd/or toggle implemented\nDec 2024\nHybrid search\nimplemented",
       "links": []
     },
     {
-      "text": "ien\nSketching",
+      "text": "Pienso Matchi\nSketching",
       "links": []
     },
     {
-      "text": "ien\nWireframing",
+      "text": "Pienso Match\nWireframing",
       "links": []
     },
     {
-      "text": "ien\nWireframing\nQuerying Match highlighting Cutlining Rug plots",
+      "text": "Pienso Match\nWireframing\nQuerying Match highlighting Cutlining Rug plots",
       "links": []
     },
     {
-      "text": "ien\nWireframing\nDocument navigation Filtering History Bookmarks",
+      "text": "Pienso Matchi\nWireframing\nDocument navigation Filtering History Bookmarks",
       "links": []
     },
     {
@@ -127,7 +127,7 @@
       "links": []
     },
     {
-      "text": "eno\nDevelopment",
+      "text": "Pienso Matchi\nDevelopment",
       "links": [
         {
           "href": "https://vimeo.com/1068456839/f63284ef2d?share=copy",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "text": "Pienso at\nReflections en testn ne te desn fast and test earl\nTestable MVP established\n\nThe search UX was crucial to\nunderstanding and debugging LLM\nvector embedding. \n\nAdvanced but accessible\n\nThe MVP knits together complex\ncapabilities, but remains digestible.\n\n\nCollaborative iteration\n\nMatch results distributed differently in\nreality than in mock-up, design and dev\nwere able to adapt in-build.\nBrief better — or ship sooner\n\nOpen-ended briefs and unclear use\ncases make for a circuitous design\nprocess. But if that’s what’s available,\nship something faster and test.\n\n\nTest output early\n\nThe search output distributed differently\nthan I’d expected. Seeing this sooner\nwould have informed designs earlier. \n\nKeep sight of product vision\n\nWhen ChatGPT came out, our vision for\nExplore’s UX was shaken.\nMulti-modal filtering\n\nVector search is more powerful when\npaired with other filters, both advanced\nand conventional.\n\n\nSuggested topics\n\nMatch is great if I know what I’m looking\nfor, but what if I don’t? Pienso might\nauto-detect clusters of similar\nsentences to help orient the user. \n\nStreaming data\n\nWhat if Explore supported streaming\ndata sources, not just .csv uploads?\nSee undeveloped features ->",
+      "text": "Pienso Match\nReflections en testn ne te desn fast and test earl\nTestable MVP established\nThe search UX was crucial to\nunderstanding and debugging LLM\nvector embedding.\nAdvanced but accessible\nThe MVP knits together complex\ncapabilities, but remains digestible.\nCollaborative iteration\nMatch results distributed differently in\nreality than in mock-up, design and dev\nwere able to adapt in-build.\nBrief better — or ship sooner\nOpen-ended briefs and unclear use\ncases make for a circuitous design\nprocess. But if that’s what’s available,\nship something faster and test.\nTest output early\nThe search output distributed differently\nthan I’d expected. Seeing this sooner\nwould have informed designs earlier.\nKeep sight of product vision\nWhen ChatGPT came out, our vision for\nExplore’s UX was shaken.\nMulti-modal filtering\nVector search is more powerful when\npaired with other filters, both advanced\nand conventional.\nSuggested topics\nMatch is great if I know what I’m looking\nfor, but what if I don’t? Pienso might\nauto-detect clusters of similar\nsentences to help orient the user.\nStreaming data\nWhat if Explore supported streaming\ndata sources, not just .csv uploads?\nSee undeveloped features ->",
       "links": [
         {
           "slide": 19,
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "text": "Multi-modal filtering\nData comes in tables, but vector\nsearch only focuses on the contents\nof one column; the rest are hidden\nmetadata. But — what if we exposed\nthem as filters?\n→ I wireframed UX options in Sep ‘23\n— and our users at Sky expressed\ninterest independently — but other,\ngenerative features were prioritized.\nDate filtering \nExplore MVP included simple date filters, but volume-over-\ntime charts for or each data set would be an upgrade.\nPer-column filters \nA tabular doc view enables more granular filtering, in-context.\nDifferent data formats would get different filter controls.\nNamed entity recognition \nConventional NER models could\ninform keyword selection.\nfull wireframes↗",
+      "text": "Multi-modal filtering\nData comes in tables, but vector\nsearch only focuses on the contents\nof one column; the rest are hidden\nmetadata. But — what if we exposed\nthem as filters?\n→ I wireframed UX options in Sep ‘23\n— and our users at Sky expressed\ninterest independently — but other,\ngenerative features were prioritized.\nDate filtering\nExplore MVP included simple date filters, but volume-over-\ntime charts for or each data set would be an upgrade.\nPer-column filters\nA tabular doc view enables more granular filtering, in-context.\nDifferent data formats would get different filter controls.\nNamed entity recognition\nConventional NER models could\ninform keyword selection.\nfull wireframes 7",
       "links": [
         {
           "href": "https://www.figma.com/board/hKLJYijwZNThVvuOxXxsTT/Pienso--Explore-%E2%80%93%C2%A0Advanced-wishlist?node-id=0-1&t=jMHqyVsSKEvSL5Lz-1",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "text": "Suggested topics and legacy support\nMatch is useful if you know what you’re\nlooking for — but what if you don’t? \nAI-suggested topics could give users an\norientating first look.\nExisting users were used to responding to\nAI-suggested topics in Pienso\nFingerprinting, but Match lacked easy\nintegration with those legacy topic models.\n→ Users asked about integration with\nlegacy topics, so I wireframed to\npropose a connective framework — \nbut other features took priority.\nA diverse topics list \nSuggested topics are visually distinct from user-generated topics, but would have the same inputs,\nin theory. Reviewing and modifying generated topics would teach users how to create their own.\nfull wireframes↗",
+      "text": "Suggested topics and legacy support\nMatch is useful if you know what you’re\nlooking for — but what if you don’t?\nAI-suggested topics could give users an\norientating first look.\nExisting users were used to responding to\nAI-suggested topics in Pienso\nFingerprinting, but Match lacked easy\nintegration with those legacy topic models.\n→ Users asked about integration with\nlegacy topics, so I wireframed to\npropose a connective framework —\nbut other features took priority.\nA diverse topics list\nSuggested topics are visually distinct from user-generated topics, but would have the same inputs,\nin theory. Reviewing and modifying generated topics would teach users how to create their own.\nfull wireframes 7",
       "links": [
         {
           "href": "https://www.figma.com/board/hKLJYijwZNThVvuOxXxsTT/Pienso--Explore-%E2%80%93%C2%A0Advanced-wishlist?node-id=0-1&t=jMHqyVsSKEvSL5Lz-1",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "text": "Streaming data\nExplore only supports the upload of\n‘static’ data sets, which requires off-\nplatform data management tasks\nwhenever a user wants to investigate\nnew data.\n\n\nBut what if Explore supported\nstreaming data? Removing friction\ncould increase regular usage.\n→ Sky asked about automating this\nprocess so they could get analysts\nreviewing new data daily, so I sketched\nup possible approaches in ‘Dec 23.\nStreaming or static data \nReal-time data in Explore would be a massive increase in utility, but would require significant back-end work to make possible.\nfull wireframes↗",
+      "text": "Streaming data\nExplore only supports the upload of\n‘static’ data sets, which requires off-\nplatform data management tasks\nwhenever a user wants to investigate\nnew data.\nBut what if Explore supported\nstreaming data? Removing friction\ncould increase regular usage.\n→ Sky asked about automating this\nprocess so they could get analysts\nreviewing new data daily, so I sketched\nup possible approaches in ‘Dec 23.\nStreaming or static data\nReal-time data in Explore would be a massive increase in utility, but would require significant back-end work to make possible.\nfull wireframes 7",
       "links": [
         {
           "href": "https://www.figma.com/board/hKLJYijwZNThVvuOxXxsTT/Pienso--Explore-%E2%80%93%C2%A0Advanced-wishlist?node-id=0-1&t=jMHqyVsSKEvSL5Lz-1",
@@ -198,7 +198,7 @@
       ]
     },
     {
-      "text": "Deployable topics, export labeled data\nOnce I’ve crafted a query that reliably\nreturns relevant matches, what if I\ncould deploy it as a document\nclassifier via API?\n\n\nThis would first require using it to\ngenerate labeled training data — so I\niterated on an annotation flow in Q3\n‘23. The feature was tabled because\ninitial annotation results proved\nunreliable.\nAnnotation configuration \nAfter configuring their topic queries and cutlines, the top-\nmatching sentences could be output as a labeled data set.\nfull wireframes↗",
+      "text": "Deployable topics, export labeled data\nOnce I’ve crafted a query that reliably\nreturns relevant matches, what if I\ncould deploy it as a document\nclassifier via API?\nThis would first require using it to\ngenerate labeled training data — so I\niterated on an annotation flow in Q3\n‘23. The feature was tabled because\ninitial annotation results proved\nunreliable.\nAnnotation configuration\nAfter configuring their topic queries and cutlines, the top-\nmatching sentences could be output as a labeled data set.\nfull wireframes 7",
       "links": [
         {
           "href": "https://www.figma.com/board/hKLJYijwZNThVvuOxXxsTT/Pienso--Explore-%E2%80%93%C2%A0Advanced-wishlist?node-id=0-1&t=jMHqyVsSKEvSL5Lz-1",

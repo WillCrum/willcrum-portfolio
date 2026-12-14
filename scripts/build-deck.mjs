@@ -1,13 +1,15 @@
 // Turns an exported PDF deck into slide images plus a JSON file of links and
 // text. Run locally (`npm run deck -- nlq`) and commit the output; the PDF
 // itself stays out of the repo.
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
-import { homedir } from "node:os";
+import { execFileSync } from "node:child_process";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { homedir, tmpdir } from "node:os";
 import path from "node:path";
 import { createCanvas } from "@napi-rs/canvas";
 import sharp from "sharp";
 import * as pdfjs from "pdfjs-dist/legacy/build/pdf.mjs";
 import { decks } from "./decks.config.mjs";
+import { repairText } from "./repair-text.mjs";
 
 const WIDTHS = [1200, 2400]; // keep in step with components/SlideViewer.tsx
 const EXPORTS = process.env.DECK_DIR ?? path.join(homedir(), "Documents/Portfolio/PDF exports");
@@ -38,7 +40,9 @@ await rm(outDir, { recursive: true, force: true });
 await mkdir(outDir, { recursive: true });
 
 const slides = [];
+const pdfLines = []; // per slide, for the text repair below
 let aspect;
+const workDir = await mkdtemp(path.join(tmpdir(), "deck-"));
 
 for (let number = 1; number <= doc.numPages; number++) {
   const page = await doc.getPage(number);
@@ -49,6 +53,7 @@ for (let number = 1; number <= doc.numPages; number++) {
   const canvas = createCanvas(Math.round(viewport.width), Math.round(viewport.height));
   await page.render({ canvas, canvasContext: canvas.getContext("2d"), viewport }).promise;
   const png = canvas.toBuffer("image/png");
+  await writeFile(path.join(workDir, `${number}.png`), png);
   for (const width of WIDTHS) {
     await sharp(png)
       .resize(width)
@@ -89,11 +94,27 @@ for (let number = 1; number <= doc.numPages; number++) {
   }
 
   const { items } = await page.getTextContent();
-  const text = items
-    .map((item) => item.str + (item.hasEOL ? "\n" : ""))
-    .join("")
-    .replace(/[ \t]+/g, " ")
-    .trim();
+  const lines = [];
+  let line = [];
+  items.forEach((item, i) => {
+    line.push(item);
+    if (!item.hasEOL && i < items.length - 1) return;
+    const text = line.map((part) => part.str).join("").replace(/[ \t]+/g, " ").trim();
+    const solid = line.filter((part) => part.str.trim());
+    if (text && solid.length) {
+      lines.push({
+        text,
+        box: toBox([
+          Math.min(...solid.map((p) => p.transform[4])),
+          Math.min(...solid.map((p) => p.transform[5])),
+          Math.max(...solid.map((p) => p.transform[4] + p.width)),
+          Math.max(...solid.map((p) => p.transform[5] + p.height)),
+        ]),
+      });
+    }
+    line = [];
+  });
+  pdfLines.push(lines);
 
   for (const label of number < doc.numPages ? NEXT_LABELS : []) {
     const wanted = squash(label + "->");
@@ -124,8 +145,25 @@ for (let number = 1; number <= doc.numPages; number++) {
     });
   }
 
-  slides.push({ text, links });
+  slides.push({ text: "", links });
 }
+
+// Text recognition is macOS only; elsewhere the PDF's text is used as is.
+let seen = [];
+if (process.platform === "darwin") {
+  const ocr = path.join(workDir, "ocr");
+  execFileSync("swiftc", ["-O", "scripts/ocr.swift", "-o", ocr]);
+  const images = slides.map((_, i) => path.join(workDir, `${i + 1}.png`));
+  seen = JSON.parse(execFileSync(ocr, images, { maxBuffer: 1 << 26 }));
+}
+let repaired = 0;
+slides.forEach((slide, i) => {
+  const before = pdfLines[i].map((l) => l.text);
+  const after = repairText(pdfLines[i], seen[i] ?? []);
+  repaired += after.filter((text, n) => text !== before[n]).length;
+  slide.text = after.join("\n");
+});
+await rm(workDir, { recursive: true, force: true });
 
 await mkdir("content/decks", { recursive: true });
 await writeFile(
@@ -133,5 +171,6 @@ await writeFile(
   JSON.stringify({ slug, aspect, slides }, null, 2) + "\n",
 );
 console.log(
-  `${slug}: ${slides.length} slides, ${slides.reduce((n, s) => n + s.links.length, 0)} links`,
+  `${slug}: ${slides.length} slides, ${slides.reduce((n, s) => n + s.links.length, 0)} links, ` +
+    `${repaired} text lines repaired`,
 );

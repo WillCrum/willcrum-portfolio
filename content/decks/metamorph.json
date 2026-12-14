@@ -3,11 +3,11 @@
   "aspect": 1.7777777777777777,
   "slides": [
     {
-      "text": "Pienso Oct 2021 – Jul 2022\nPienso\n\nMetamorph\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\n\nDevelopment Jack Murphy, Brian Cort,\nFelipe Balduino Cassar\npiensoom",
+      "text": "Pienso Oct 2021 – Jul 2022\nPienso\nMetamorph\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\nDevelopment Jack Murphy, Brian Cort,\nFelipe Balduino Cassar\npienso.com",
       "links": []
     },
     {
-      "text": "Pienso Oct 2021 – Jul 2022\nPienso Metamorph\nAutomated deep-learning training that\ninforms and delights\nUI UX AI/ML 0→1\neam\nDesign Will Crum\n\nDevelopment Jack Murphy, Brian Cort,\nFelipe Balduino Cassar\nhallenges\nH ands-off UX – Deep learning\ntraining is an automated, wait-and-\nsee process.\n\nMany metrics – Performance stats\nare available, but technical. Which\nwould actually inform users?\n\nDelight them – Could this slow, dry\nprocess be visually appealing?\naground\nWe wanted to enable our users to turn\nlabeled training data into accurate deep\nlearning models for text classification.\netie\nProvide a descriptive, delightful training\nUI that lets users observe model quality\nin real time — and spot issues early.\nroess\n0-1 stand-up of a new feature MVP. I\nsketched, wireframed, mocked up, and\nrefined in build with the dev team.\nBriefed in Oct 2021, MVP built by EOY,\nwith further refinement in 2022.\nutomes\nCapability, delivered – Users could\nnow convert their labeled data into\nmore accurate deep learning models\n\nActionable info – Our real-time\nmetrics let users immediately spot if\nmodel was failing, and why.\n\nData viz delight – Users enjoyed\nwatching the charts warp and wiggle\n\nLions\nBears\nTigers\nTrue +\n750\n700\n50\n100\nOh my\nFalse –\nFalse +\n.91.91F 1 SCORE\n475\nTrue + 363\n112\n90\n.55\nFalse –\nFalse +\nF 1 SCORE\nKeep reading ->",
+      "text": "Pienso Oct 2021 – Jul 2022\nPienso Metamorph\nAutomated deep-learning training that\ninforms and delights\nUI UX AI/ML 0→1\nTeam\nDesign Will Crum\nDevelopment Jack Murphy, Brian Cort,\nFelipe Balduino Cassar\nChallenges\nH ands-off UX – Deep learning\ntraining is an automated, wait-and-\nsee process.\nMany metrics – Performance stats\nare available, but technical. Which\nwould actually inform users?\nDelight them – Could this slow, dry\nprocess be visually appealing?\nBackground\nWe wanted to enable our users to turn\nlabeled training data into accurate deep\nlearning models for text classification.\nObjective\nProvide a descriptive, delightful training\nUI that lets users observe model quality\nin real time — and spot issues early.\nProcess\n0-1 stand-up of a new feature MVP. I\nsketched, wireframed, mocked up, and\nrefined in build with the dev team.\nBriefed in Oct 2021, MVP built by EOY,\nwith further refinement in 2022.\nOutcomes\nCapability, delivered – Users could\nnow convert their labeled data into\nmore accurate deep learning models\nActionable info – Our real-time\nmetrics let users immediately spot if\nmodel was failing, and why.\nData viz delight – Users enjoyed\nwatching the charts warp and wiggle\nLions\nBears\nTigers\nTrue +\n750\n700\n50\n100\nOh my\nFalse –\nFalse +\n.91.91F 1 SCORE\n475\nTrue + 363\n112\n90\n.55\nFalse –\nFalse +\nF 1 SCORE\nKeep reading ->",
       "links": [
         {
           "slide": 3,
@@ -22,11 +22,11 @@
       ]
     },
     {
-      "text": "Pienso Metamorph\nTopic cards ✸ Feature focus ✸\nSuccess hinged on how intuitively we communicated each topic’s health. n the\nend, we chose to use a simplified, proportionately sied confusion matri\ntruefalse by positivenegative for each topic card’. nhealthy topics should\ncatch the user’s eye with oversied false positives’ or false negatives’ quadrants.\nTrue Positives\n\nDocs that were correctly\nclassified into this topic.\nFor a perfect topic, this is\nthe only square you’d see.\nFalse Positives\n\nDocs that were incorrectly\nclassified into this topic\nFalse Negatives\n\nDocs that should have\nbeen classified into this\ntopic, but were missed.\nTrue Negatives?\n\nThat would be every other\ndocument in the training data!\nSo we don’t graph those.",
+      "text": "Pienso Metamorph\nTopic cards ✸ Feature focus ✸\nSuccess hinged on how intuitively we communicated each topic's \"health.\" In the\nend, we chose to use a simplified, proportionately sized 2x2 confusion matrix\n(true-false by positive-negative) for each 'topic card'. Unhealthy topics should\ncatch the user's eye with oversized 'false positives' or 'false negatives' quadrants.\nTrue Positives\nDocs that were correctly\nclassified into this topic.\nFor a perfect topic, this is\nthe only square you’d see.\nFalse Positives\nDocs that were incorrectly\nclassified into this topic\nFalse Negatives\nDocs that should have\nbeen classified into this\ntopic, but were missed.\nTrue Negatives?\nThat would be every other\ndocument in the training data!\nSo we don’t graph those.",
       "links": []
     },
     {
-      "text": "Pienso Metamorph\nFeature overview\nhealthy model’s topic grid will show confusion matrices dominated by the solid-\ncolored true positives’ uadrant. These change as the model trains. verall\ntraining status and model health is traced in the left sidebar.\nLive metrics\n\nShows the model’s current\niteration (or “epoch”) and\noverall metrics of accuracy\nand loss — also plotted\nlive in the graph below.\nPer-epoc metrics\n\nFinal metrics for\ncompleted epochs are\nlisted here.\nConfusion matrix\n\nThe classic 2x2 error\ntable, reinterpreted as an\narea-driven chart.\nTrainin aidatio\nn subset is set\naside to test how well the\nmodel can generalize\nbeyond its training input.\nTopic cards\n\nEach topic is created from\nthe n associated labeled\ntraining examples.\nPer-topic metrics\n\nShows how many example\ndocs were classified\ncorrectly (T+), incorrectly\n(F+), or missed (F-).\nF1 score\n\nThis stat summarizes the\nper-topic metrics — the\ncloser to 1, the better.",
+      "text": "Pienso Metamorph\nFeature overview\nA healthy model's topic grid will show confusion matrices dominated by the solid-\ncolored 'true positives' quadrant. These change as the model trains. Overall\ntraining status and model health is tracked in the left sidebar.\nLive metrics\nShows the model’s current\niteration (or “epoch”) and\noverall metrics of accuracy\nand loss — also plotted\nlive in the graph below.\nPer-epoch metrics\nFinal metrics for\ncompleted epochs are\nlisted here.\nConfusion matrix\nThe classic 2x2 error\ntable, reinterpreted as an\narea-driven chart.\nTraining / Validation\nA validation subset is set\naside to test how well the\nmodel can generalize\nbeyond its training input.\nTopic cards\nEach topic is created from\nthe n associated labeled\ntraining examples.\nPer-topic metrics\nShows how many example\ndocs were classified\ncorrectly (T+), incorrectly\n(F+), or missed (F-).\nF1 score\nThis stat summarizes the\nper-topic metrics — the\ncloser to 1, the better.",
       "links": [
         {
           "href": "https://deepai.org/machine-learning-glossary-and-terms/epoch",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "text": "Pienso Metamorph\nUX flow: from initiation to deployment\nDeep Learning training starts with a labeled training data set and ends with a topic\nmodel that can be deployed to classify new documents. In between, users watch\nmodel health progress, and can choose to abort training if anything looks amiss.\nWatch a sped-up video of the training process here.\nModel creation Model processing\nNew models are created via a modal for input selection,\nthe most important of which is the labeled training data\nset.\nOn the processing page, users can watch real-time\nmetrics as their model trains, one epoch at a time.\nIntervention\n\nIf a topic is performing poorly, the user can intervene by\nstopping processing. Trying again with more representative\ntraining data should fix most issues.\nFinalization & deployment\nWhen target accuracy or maximum epochs are reached,\nusers can select any epoch and make it deployable (i.e.\navailable for selection in Pienso Deploy, where multi-model\nAPI deployments are managed).\nSee process ->",
+      "text": "Pienso Metamorph\nUX flow: from initiation to deployment\nDeep Learning training starts with a labeled training data set and ends with a topic\nmodel that can be deployed to classify new documents. In between, users watch\nmodel health progress, and can choose to abort training if anything looks amiss.\nWatch a sped-up video of the training process here.\nModel creation Model processing\nNew models are created via a modal for input selection,\nthe most important of which is the labeled training data\nset.\nOn the processing page, users can watch real-time\nmetrics as their model trains, one epoch at a time.\nIntervention\nIf a topic is performing poorly, the user can intervene by\nstopping processing. Trying again with more representative\ntraining data should fix most issues.\nFinalization & deployment\nWhen target accuracy or maximum epochs are reached,\nusers can select any epoch and make it deployable (i.e.\navailable for selection in Pienso Deploy, where multi-model\nAPI deployments are managed).\nSee process ->",
       "links": [
         {
           "href": "https://vimeo.com/1057596131/cc527b3b6e?share=copy",
@@ -118,23 +118,23 @@
       ]
     },
     {
-      "text": "Pienso Metamorph\nTimeline\nhe e proe ote o terate met hhet\na oaorate reemet ptate rear ree\nth mahe ear a eeer ea t ra parae th other proet\ne\nAn MVP (without per-topic info)\nwas designed and built by EOY.\nt\nDesign was briefed in late\nOctober along with a\nrelated feature, Annotate.\ne\nPer-topic UX finalized. Dev\nteam begins back-end work to\nsupport real-time metrics.\nMa\nFinal hi-fi mock-ups were\nhanded off for development.\nFinal refinements like graph\norientation and animation\ncadence happened\ncollaboratively in development.",
+      "text": "Pienso Metamorph\nTimeline\nThe design process consisted of iterative sketching, mid-fidelity wireframing, high-fidelity\nmock-ups, and collaborative refinement in development — punctuated by regular reviews\nwith machine learning and engineering leads. It ran in parallel with other projects.\ne\nAn MVP (without per-topic info)\nwas designed and built by EOY.\nt\nDesign was briefed in late\nOctober along with a\nrelated feature, Annotate.\ne\nPer-topic UX finalized. Dev\nteam begins back-end work to\nsupport real-time metrics.\nMa\nFinal hi-fi mock-ups were\nhanded off for development.\nFinal refinements like graph\norientation and animation\ncadence happened\ncollaboratively in development.",
       "links": []
     },
     {
-      "text": "ien\nSketching",
+      "text": "Pienso Metamorph\nSketching",
       "links": []
     },
     {
-      "text": "ien\nSketching",
+      "text": "Pienso Metamorph\nSketching",
       "links": []
     },
     {
-      "text": "ien\nWireframing",
+      "text": "Pienso Metamorph\nWireframing",
       "links": []
     },
     {
-      "text": "ien\nWireframing\nOverall metrics Per-topic metrics Validation visualization Document view",
+      "text": "Pienso Metamorph\nWireframing\nOverall metrics Per-topic metrics Validation visualization Document view",
       "links": []
     },
     {
@@ -142,7 +142,7 @@
       "links": []
     },
     {
-      "text": "eno\nDevelopment",
+      "text": "Pienso Metamorph\nDevelopment",
       "links": [
         {
           "href": "https://vimeo.com/1057596131/cc527b3b6e?share=copy",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "text": "ienso etaorp\nensos sall user ase lts te utlt of uanttatve suess etrs\nut as an anedotal t t our ore usersReflections\nNew capability delivered\n\nMetamorph lets users easily convert\ntheir existing Fingerprint models into\nmore accurate deep learning models. \n\nVisual delight\n\nUsers reportedly enjoyed watching the\ncharts warp and wiggle during training.\n\n\nNovel data visualization format\n\nThe remixed confusion matrix gives an\nintuitive, gestalt sense of topic\nperformance. \nClear objective, clear path\n\nThis project’s narrow scope enabled\nfocused iteration and a fast turnaround. \n\nAdoption roadblocks\n\nIt took Sky’s insights team months to\nswap in the new models to the org’s\nexecutive dashboards, largely due to\norg issues around score expectations.\nData set diagnostics\n\nWe might predict low model quality by\nflagging if training data’s labels are\nunevenly distributed across the docs.\n\n\nDocument view\n\nUsers might investigate example docs to\ngranularly understand why a topic is\ntraining poorly. \n\nData set refinement UX\n\nWhat if users could interactively refine\ndata labels? This would close the UX\ngap between Annotate and Metamorph.\nSee undeveloped features ->",
+      "text": "Pienso Metamorph\nPienso's small user base limits the utility of quantitative success metrics,\nut as an anedotal t t our ore usersReflections\nNew capability delivered\nMetamorph lets users easily convert\ntheir existing Fingerprint models into\nmore accurate deep learning models.\nVisual delight\nUsers reportedly enjoyed watching the\ncharts warp and wiggle during training.\nNovel data visualization format\nThe remixed confusion matrix gives an\nintuitive, gestalt sense of topic\nperformance.\nClear objective, clear path\nThis project’s narrow scope enabled\nfocused iteration and a fast turnaround.\nAdoption roadblocks\nIt took Sky’s insights team months to\nswap in the new models to the org’s\nexecutive dashboards, largely due to\norg issues around score expectations.\nData set diagnostics\nWe might predict low model quality by\nflagging if training data’s labels are\nunevenly distributed across the docs.\nDocument view\nUsers might investigate example docs to\ngranularly understand why a topic is\ntraining poorly.\nData set refinement UX\nWhat if users could interactively refine\ndata labels? This would close the UX\ngap between Annotate and Metamorph.\n• RES See undeveloped features →",
       "links": [
         {
           "slide": 14,
@@ -171,11 +171,11 @@
       ]
     },
     {
-      "text": "etamorph\nData set diagnostics\nWhat if we could predict model quality\nby auto-assessing training data\nquality — before training even starts?\nPreemptively flagging unevenly\ndistributed training labels could save\nthe user time and compute power.\nHere are early sketches on how we\nmight describe “topic equity.”\n→ ‘Data set management’ was deemed\nout of scope, so these insights would\nbe un-actionable information.\nTopic diversity, topic equity\n\nWhat if generated easy-to-understand, letter\ngrade scores for how evenly a training data\nset’s labels are distributed across the\nexample documents? Users could quickly\nprioritize which topics need more examples.\nSingle-label or multi-label data\n\nDo my training examples have one label per doc, or\nmultiple? What’s the percentage breakdown? This\nhas a direct impact on model capabilities, so we\ncould be explicit.",
+      "text": "Pienso Metamorph\nData set diagnostics\nWhat if we could predict model quality\nby auto-assessing training data\nquality — before training even starts?\nPreemptively flagging unevenly\ndistributed training labels could save\nthe user time and compute power.\nHere are early sketches on how we\nmight describe “topic equity.”\n→ ‘Data set management’ was deemed\nout of scope, so these insights would\nbe un-actionable information.\nTopic diversity, topic equity\nWhat if generated easy-to-understand, letter\ngrade scores for how evenly a training data\nset’s labels are distributed across the\nexample documents? Users could quickly\nprioritize which topics need more examples.\nSingle-label or multi-label data\nDo my training examples have one label per doc, or\nmultiple? What’s the percentage breakdown? This\nhas a direct impact on model capabilities, so we\ncould be explicit.",
       "links": []
     },
     {
-      "text": "etamorph\nDocument view\nA possible documents view would\nshow the example docs for each topic,\nwhich could be helpful detail for poor-\nperforming topics.\n\n\nHelpful info for poor-performing\ntopics, it also would have laid the\nfoundation for a data refinement UX.\nBut this functionality was deemed out\nof MVP scope, so document view was\ntabled.\n→ This was also tabled as part of\nthe ‘data set management’\nscope of the future.\nTraining and validation examples, per-topic \nSelect a poor-performing topic on the left,\nthen sift through its documents on the right\nto see which example docs are failing.",
+      "text": "Pienso Metamorph\nDocument view\nA possible documents view would\nshow the example docs for each topic,\nwhich could be helpful detail for poor-\nperforming topics.\nHelpful info for poor-performing\ntopics, it also would have laid the\nfoundation for a data refinement UX.\nBut this functionality was deemed out\nof MVP scope, so document view was\ntabled.\n→ This was also tabled as part of\nthe ‘data set management’\nscope of the future.\nTraining and validation examples, per-topic\nSelect a poor-performing topic on the left,\nthen sift through its documents on the right\nto see which example docs are failing.",
       "links": []
     }
   ]

@@ -1,4 +1,5 @@
 import extractionDemo from "./extraction-demo.json";
+import extractionMockups from "./extraction-mockups.json";
 import match from "./match.json";
 import metamorph from "./metamorph.json";
 import nlq from "./nlq.json";
@@ -28,4 +29,5 @@ export const decks: Record<string, Deck> = {
 export const supplements: Record<string, Deck & { title: string }> = {
   "nlq-presentation": { ...nlqPresentation, title: "NLQ presentation" },
   "nlq-data-context": { ...nlqDataContext, title: "Data Context & NLQ" },
+  "extraction-mockups": { ...extractionMockups, title: "Extraction demo mock-ups" },
 };
