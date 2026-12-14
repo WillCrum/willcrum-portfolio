@@ -29,8 +29,8 @@ export const projects: Project[] = [
     },
     caseStudyCta: {
       label: "Read case study",
-      href: "https://www.figma.com/deck/9VRj7YDHc35insiIpw6fw2/Pienso-NLQ-Case-Study?node-id=0-1&t=mHoDmX4s4YHYEaxp-1",
-      external: true,
+      href: "#case-study",
+      external: false,
     },
     hero: {
       alt: "NLQ query template and document-supported response panel",
