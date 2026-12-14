@@ -210,8 +210,8 @@ export const projects: Project[] = [
     },
     caseStudyCta: {
       label: "Read case study",
-      href: "https://www.figma.com/deck/lTENMJVJm78AlJZdRlTwx6",
-      external: true,
+      href: "#case-study",
+      external: false,
     },
   },
   {
@@ -259,8 +259,8 @@ export const projects: Project[] = [
     },
     caseStudyCta: {
       label: "Read case study",
-      href: "https://www.figma.com/deck/UkPMbG7q7lNxEU3AJqiVRT",
-      external: true,
+      href: "#case-study",
+      external: false,
     },
   },
   {
@@ -373,8 +373,8 @@ export const projects: Project[] = [
     },
     caseStudyCta: {
       label: "Read case study",
-      href: "https://www.figma.com/deck/8v5EUyaPZdJariwZpRokns",
-      external: true,
+      href: "#case-study",
+      external: false,
     },
   },
   {
@@ -434,8 +434,8 @@ export const projects: Project[] = [
     },
     caseStudyCta: {
       label: "Read case study",
-      href: "https://www.figma.com/deck/2gUHRCuqu0ttuDYnMumjtm",
-      external: true,
+      href: "#case-study",
+      external: false,
     },
   },
   {

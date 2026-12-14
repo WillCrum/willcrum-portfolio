@@ -24,7 +24,7 @@
           "box": [
             89.58,
             91.57,
-            6.1,
+            7.28,
             1.67
           ]
         }
@@ -51,7 +51,7 @@
           "box": [
             90.78,
             93.06,
-            5.71,
+            6.89,
             1.67
           ]
         }
@@ -157,7 +157,7 @@
           ]
         },
         {
-          "href": "https://www.figma.com/slides/UkeVFrc1JYDnx6vOAQpAJj",
+          "href": "/slides/nlq-presentation",
           "box": [
             83.91,
             38.18,
@@ -190,7 +190,7 @@
       "text": "Data context\nI proposed a feature that would facilitate\ndata-specific queries like Sky asked for.\n\n\nUsers would be able to add background\ninfo about their docs — e.g. “these are\ncustomer call transcripts; please ignore\nwhen support says [X,Y,Z]” — that would\nthen be injected into NLQ’s prompt chain\nas additional instructions.\n→ Sonia and I sprinted on an MVP\napproach, but Karthik’s demands for\na higher-friction UX to “spark user\nreflection” derailed MVP clarity.\nSee the Data Context slides here ↗️",
       "links": [
         {
-          "href": "https://www.figma.com/slides/rcIfCxQv3khykyivRHNydG",
+          "href": "/slides/nlq-data-context",
           "box": [
             32.34,
             95.77,

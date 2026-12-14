@@ -12,6 +12,11 @@ import { decks } from "./decks.config.mjs";
 const WIDTHS = [1200, 2400]; // keep in step with components/SlideViewer.tsx
 const EXPORTS = process.env.DECK_DIR ?? path.join(homedir(), "Documents/Portfolio/PDF exports");
 const PDFJS = path.resolve("node_modules/pdfjs-dist") + "/";
+const INDEX_SLIDE = 2; // where "back to index" goes
+// On-slide buttons that Figma does not export as links; each one (followed by
+// an arrow) goes to the next slide.
+const NEXT_LABELS = ["Keep reading", "See process", "See undeveloped features"];
+const squash = (text) => text.replace(/\s/g, "").replace("→", "->").toLowerCase();
 
 const slug = process.argv[2];
 const config = decks[slug];
@@ -69,6 +74,10 @@ for (let number = 1; number <= doc.numPages; number++) {
     const url = annotation.url ?? annotation.unsafeUrl;
     if (url) {
       if (!/^(https?:|mailto:)/i.test(url)) continue;
+      if (url.includes(`figma.com/slides/${config.figmaId}`)) {
+        links.push({ slide: INDEX_SLIDE, label: "Back to index", box: toBox(annotation.rect) });
+        continue;
+      }
       links.push({ href: config.redirects?.[url] ?? url, box: toBox(annotation.rect) });
     } else if (annotation.dest) {
       const dest =
@@ -86,15 +95,15 @@ for (let number = 1; number <= doc.numPages; number++) {
     .replace(/[ \t]+/g, " ")
     .trim();
 
-  for (const jump of config.jumps?.filter((j) => j.slide === number) ?? []) {
-    const wanted = jump.text.replace(/\s/g, "").toLowerCase();
+  for (const label of number < doc.numPages ? NEXT_LABELS : []) {
+    const wanted = squash(label + "->");
     // The label may be split across several text runs: grow a window until
     // it contains the whole phrase.
     let found;
     for (let start = 0; start < items.length && !found; start++) {
       let joined = "";
       for (let end = start; end < items.length; end++) {
-        joined += items[end].str.replace(/\s/g, "").toLowerCase();
+        joined += squash(items[end].str);
         if (joined.startsWith(wanted)) {
           found = items.slice(start, end + 1).filter((item) => item.str.trim());
           break;
@@ -102,13 +111,10 @@ for (let number = 1; number <= doc.numPages; number++) {
         if (!wanted.startsWith(joined)) break;
       }
     }
-    if (!found) {
-      console.warn(`! slide ${number}: no text "${jump.text}", jump link skipped`);
-      continue;
-    }
+    if (!found) continue;
     links.push({
-      slide: jump.to,
-      label: jump.text,
+      slide: number + 1,
+      label,
       box: toBox([
         Math.min(...found.map((i) => i.transform[4])),
         Math.min(...found.map((i) => i.transform[5])),

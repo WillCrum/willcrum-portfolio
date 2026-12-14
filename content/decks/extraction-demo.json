@@ -1,0 +1,233 @@
+{
+  "slug": "extraction-demo",
+  "aspect": 1.7777777777777777,
+  "slides": [
+    {
+      "text": "Pienso Nov 2024\nPienso\n\nExtraction demo\nUX design sprint leadership\nTeam\nDesign Will Crum (UX lead), \nEnnio Dybelli (UI lead), Sonia Wu (UX)\n\nDevelopment Felipe Balduino Cassar\niensocom",
+      "links": []
+    },
+    {
+      "text": "Pienso Nov 2024\nExtraction demo\nA sprint-built invoice extraction sales\ndemo tool, with a phased MVP approach\nUX 0→1 design sprint leadership\neam\nDesign Will Crum (UX lead), \nEnnio Dybelli (UI lead), Sonia Wu (UX)\n\nDevelopment Felipe Balduino Cassar\nhallenes\nT ime crunch – Leadership asked\nwhat we could design in one week.\n\nLow bar for MVP – Expectations were\nlow, but design knew that a better UX\nwould make for a stickier demo.\n\nPartner buy-in – Before we could\nimpress customers, we needed to\nimpress the resellers.\nacround\nWe had the tech to compete in the big-\nmoney ‘intelligent document processing’\n(IDP) market — if we moved quickly.\nbective\nCreate a demo site that resellers can use\nto showcase Pienso’s new invoice\nextraction capabilities.\nProcess\n5-day sprint – We went from brief to\ndev handoff in 1 week, and a working\ndemo site in <6 weeks.\n\nPhased MVPs – We structured our\nhand-off designs so they could be\nbuilt in stages.\n\nStakeholder reviews – We consulted\nour reseller users before and after\nthe sprint.\nutcomes\nR apid delivery – We went from brief\nto dev handoff in 1 week, with a\nworking demo site 5 weeks later.\n\nNice-to-haves included – The\nphased MVP approach got design’s\ndesired features into final scope.\n\nSales, enabled – Pienso could now\ntake center-stage in our resellers’\nIDP-related sales presentations. Keep reading ->",
+      "links": [
+        {
+          "href": "https://en.wikipedia.org/wiki/Document_processing#Automatic_document_processing",
+          "box": [
+            26.4,
+            59.59,
+            1.55,
+            2.02
+          ]
+        },
+        {
+          "slide": 3,
+          "label": "Keep reading",
+          "box": [
+            89.58,
+            91.57,
+            7.28,
+            1.67
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pienso traction emo\nOpportunity knocks\nienso int normally play in the\nI market,ut leaership\nha spotte an opportunity.\nBackground\nBy leveraging the latest LLMs, we could consistently beat\nleading providers for accuracy when extracting info from\ninvoices.\n\n\nAnd invoice extraction is big money: it’s almost half of the\n$10.5B global IDP market.\n\n\nWe had reseller relationships to get us in the door. But in tech\nsales, seeing is believing — so we needed interactive proof.\nObjective\nCreate a demo site that resellers can use to showcase Pienso’s\nnew invoice extraction capabilities.\nIDP market share by function (2026)\n45.6% Finance & accounting\n7.7% Human resources\n30.4% Supply chain & procurement\n15.2% Other (legal, marketing etc.)\nSource: Fortune Business Insights ↗️",
+      "links": [
+        {
+          "href": "https://www.fortunebusinessinsights.com/intelligent-document-processing-market-108590",
+          "box": [
+            81.98,
+            65.98,
+            11.99,
+            2.02
+          ]
+        }
+      ]
+    },
+    {
+      "text": "iens\nSprint to the finish\nChallenge\nWe were in a time crunch: leadership asked\nwhat the three of us we could design in one\nweek.\nProcess\nSo we ran a 5-day design sprint — a slight remix\nof different processes we’d encountered before.\nOutcome\nWe achieved rapid delivery, going from brief to\ndev handoff in one week, with a working demo\nsite 5 weeks later.\nSee our design sprint igam here",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y/Pienso--Extraction-Demo--Sprint-?node-id=0-1&t=2SC9A8cucHk7Q3nG-1",
+          "box": [
+            31.51,
+            94.29,
+            13.44,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pieso\nMVP diplomacy\nChallenge\nThere was a low bar for MVP: leadership\nwanted speed, and resellers were used to\ndemos that were fake or nonexistent. But we\nknew that a better UX would help keep Pienso\ntop-of-mind with our partners.\nProcess\nWe designed two MVPs — a “single page”\nversion that checked the boxes, and a second\nthat added our recommended “space” view — so\nthe demo could be built in phases.\nOutcome\nDesign’s nice-to-haves made the final build, and\nthe better UX was delivered. xplore our igma designs here",
+      "links": [
+        {
+          "href": "https://www.figma.com/design/JybOFTV16zrU05Wp0wB22h/Pienso-copy-over--Figma-designs?node-id=3-99274&t=r0eetAyLpzhfpjag-1",
+          "box": [
+            31.51,
+            94.29,
+            12.37,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pienso Extraction demo\nDocument view ✸ Feature focus ✸\nn a ineae er cod oad and extract one docment at a time i\nod e eno to meet or rint rie reirement\nDocument reade\nstandard P naigator\nprevie\nhows the mahine\nreadale outut format\nKey file answers\n\nWhat does the key file say?\nExtraction output\n\nWhat did Pienso return?\nConfidence levels\n\nHigh, medium, low, missing",
+      "links": []
+    },
+    {
+      "text": "Pienso Extraction demo\nUX flow: Overview\nhe demo is designed to let sales reps uickly showcase Pienso’s ability to\naccurately extract common fields from a variety of invoices\nUpload invoice(s) Run extraction\nIdeally, would-be customers bring their own hard-to-extract\ninvoice PDFs so we can show off our extraction chain live.\nUpload answer key file (optional)\nWe let users initiate extraction so they can experience\nprocessing time duration: a few seconds per document.\nUsers can also upload an answer key file, which will speed up\nevaluating Pienso’s extraction results at the end.\nAssess results\nPienso’s chain returns a confidence level alongside each field,\nto flag which fields posed a challenge.\nKey-based results assessment\nKey file users can immediately see which fields weren’t\nextracted correctly, plus an overall accuracy score.",
+      "links": []
+    },
+    {
+      "text": "Pienso Extraction demo\nSpace view ✸ Feature focus ✸\nt aed on or er interie e recommended ace ae ere er cod\noad and extract mtie doc at once and oranie tem into ctomereciic eion\nSpace management\n\nSelect, rename, add or\ndelete spaces\nDocument cards\n\nPreviews the document\nand metainfo. Click here to\naccess document view.\nKey file management\n\nOne key file per space\nSpace controls\n\nQuick all-doc action for:\nextracting; downloading;\nresetting output; deletion\nDocument controls\n\nxpected per-doc actions",
+      "links": []
+    },
+    {
+      "text": "ienso rain de\nBuilding trust\ne de ed r e r\nand e ed r deign\nr\nChallenge\nBefore impressing customers, we had to\nimpress our core users — the sales team at\nLydonia — to get partner buy-in.\nProcess\nWe treated Lydonia’s sales team like\nstakeholders, conducting user interviews upfront\nand soliciting feedback in post-sprint reviews.\nOutcome\nThe close collaboration paid off: Pienso could\nnow take center-stage in Lydonia’s IDP-related\npresentations. Sales, enabled.\nWatch Pienso’s head of sales present the demo on a Lydonia webinar ouTube link Keep reading →",
+      "links": [
+        {
+          "href": "https://lydonia.ai/videos/qa-stop-struggling-with-documents-automate-95-of-the-work-with-ai/",
+          "box": [
+            31.51,
+            94.29,
+            27.12,
+            1.79
+          ]
+        },
+        {
+          "href": "https://www.youtube.com/watch?v=xwywT_YzPwY",
+          "box": [
+            61.56,
+            94.29,
+            4.96,
+            1.79
+          ]
+        },
+        {
+          "slide": 10,
+          "label": "Keep reading",
+          "box": [
+            90.57,
+            94.17,
+            7.28,
+            1.67
+          ]
+        }
+      ]
+    },
+    {
+      "text": "tractiondeo\nOur sprint process\nGiven the urgency, we tried out a\nconventional 5-day design sprint process:\n\n\nUnderstand – The first day is talking-\nheavy. We defined our goals, got user\ncontext, and identified constraints.\n\nIdeate – On Day 2, we: shared\ncompetitive inspiration; sketched fast\nand slow; reviewed and discussed.\n\nDecide – Next, we consolidated the best\nideas from Day 2 into on a wireframe\n‘storyboard’ that consolidated our\nwinning approaches from the day before\n\nPrototype – Time to create mock-ups in\nour new visual style, driven by Ennio.\n\nTest – We reviewed our designs with\nleadership and engineering, then sales/\nLydonia (over >1 day).\n\n\nBy week’s end, we had a design, actionable\nfeedback, and enough for engineering to\nget started. See our design sprint FigJam here ↗",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y/Pienso--Extraction-Demo--Sprint-?node-id=0-1&t=2SC9A8cucHk7Q3nG-1",
+          "box": [
+            31.51,
+            94.29,
+            13.44,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Day 1: Understanding our goals\nWe started the day by listing and\ndiagramming the project objectives, and\nconsidering where we might go wrong.\n\n\nThe we met with: leadership to validate;\nengineering to understand technical scope;\nsales to understand our users.\n\n\nBy day’s end, we’d synthesized this into a\ntarget statement: Establish confidence in\nPienso’s extraction capabilities with a\nsimple, transparent demo.\n→ This wasn’t focused enough. We\nresolved to explicitly list requirements\nand out-of-scopes for future sprints. See our design sprint FigJam here ↗",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y/Pienso--Extraction-Demo--Sprint-?node-id=0-1&t=2SC9A8cucHk7Q3nG-1",
+          "box": [
+            31.51,
+            94.29,
+            13.44,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Day 2: Developing our ideas\nDay 2 began with sharing competitive\nresearch we’d done asynchronously.\n\n\nNext came rapid ‘Crazy 8s’ sketching\naround key interactions, followed by more\nin-depth looks at holistic solutions.\n\n\nWe presented our sketches and voted on\nwhat we liked in each.\n→ This was very generative, but we\nneeded to more explicitly note which\nideas should progress to day 3. See our design sprint FigJam here ↗",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y/Pienso--Extraction-Demo--Sprint-?node-id=0-1&t=2SC9A8cucHk7Q3nG-1",
+          "box": [
+            31.51,
+            94.29,
+            13.44,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Day 3: Deciding on a direction\nWe spent day 3 We collaborating on a\nwireframe ‘storyboard’ that integrated the\nbest of our ideas from day 2, while trimming\neverything that felt non-essential for MVP.\n→ We lacked detailed success criteria, so\nended up debating details that weren’t\ncentral to the project.\nSee our design sprint FigJam here ↗",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y/Pienso--Extraction-Demo--Sprint-?node-id=0-1&t=2SC9A8cucHk7Q3nG-1",
+          "box": [
+            31.51,
+            94.29,
+            13.44,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Day 4: “Prototying” in Figma\nNext, we progressed to hi-fi mock-ups in\nFigma, spearheaded by Ennio. This was an\nearly testing ground of our in-progress\ndesign system’s components.\n→ We should have taken an additional\nday to iron out UX uncertainties before\njumping into final tools. See our handoff Figma designs here ↗",
+      "links": [
+        {
+          "href": "https://www.figma.com/design/JybOFTV16zrU05Wp0wB22h?node-id=3-99274#1705510696",
+          "box": [
+            31.51,
+            94.29,
+            14.24,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Day 5: Testing out our proposal\nWe ended by vetting storyboards with\nleadership and engineering, which yielded\nfine-tuning UX feedback. We shared the\nrefined version with Lydonia the week later;\nthey were eager to start using it.\n→ I’d prefer to catch IX refinements (e.g.\nkey file IX) within the design sprint,\nrather than leadership reviews. But we\nstill went from design brief to front-end\ndevelopment in record time. See refined mock-up presentation here ↗️",
+      "links": [
+        {
+          "href": "https://www.figma.com/slides/aYHTezXVEryl6viw3LTlcN",
+          "box": [
+            31.51,
+            94.29,
+            15.4,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "ienso\nSprint notes\nTarget statement\n\nFollowing existing sprint templates, we ended Day 1 with\na statement that turned our objective into a headline.\nBut in hindsight, it wasn’t specific enough.\nRequirements, nice-to-haves, and out-of-scopes\n\nWe resolved to clearly enumerate and prioritize our\nfeatures — to keep us on task during the sprint, and to\nremember what we’re testing for at the end.\nOpen-ended UX deliberation\n\nWe sketched, shared, critiqued, and collaborated on a\nwireframe storyboard. But when we moved on to “final”\nmock-ups, some questions remained unanswered.\nExplicit UX decisions, pre-prototype\n\nIncorporate more structured voting into sketch critiques.\nLeverage better-written requirements to inform\ndecisions. And don’t move on until this is all done.\nUnclear post-sprint ownership\n\nWhose responsibility was it to make post-sprint\nrefinements? Due to our unfinished design system, this\nended up split between Ennio and myself.\nDefine post-sprint ownership\n\nDesignate a project owner for after the sprint. Having a\ndesign system in place makes this easier.\nRead our sprint post-mortem notes here ↗️",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/QjlDxfmi9hNZPTfWXBZS2Y?node-id=1-8358#1705642249",
+          "box": [
+            57.19,
+            94.94,
+            15.84,
+            1.79
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Learnings\nAnchored by requirements\nWe added an explicit “scoping” step to Day\n1, which we then validated with leadership.\nThe items listed here would inform all our\nfuture reviews and discussions.\nFlexible duration\nWhile our initial timeline was three days, we\nwere happy to let it swell to five when we\nneeded wanted more time on the sketching\nand deliberation/consolidation steps. See our next sprint here ↗️",
+      "links": [
+        {
+          "href": "https://www.figma.com/board/i4QMKuOL3S90zUNkkHDYrq/Pienso--Data-Context?node-id=1-21851&t=3TSx5WkcW2CQKqKY-1",
+          "box": [
+            31.51,
+            94.29,
+            9.44,
+            1.79
+          ]
+        }
+      ]
+    }
+  ]
+}
