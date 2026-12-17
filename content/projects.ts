@@ -447,6 +447,13 @@ export const projects: Project[] = [
     headline: "Soccer uniforms that 140+ teammates can all agree on",
     body: "My amateur club had 5 teams, an established brand identity, and some worn-out kits. As a senior player and designer, I was excited to develop new home and away concepts.",
     tags: ["visual design", "side projects"],
+    eyebrow: "WIFC home & away kits",
+    pageHero: {
+      src: "/images/projects/wifc/hero-kits.webp",
+      alt: "The green WIFC home jersey and white away jersey",
+      width: 2400,
+      height: 1500,
+    },
     hero: {
       alt: "WIFC home and away soccer kit concepts",
       artwork: {
@@ -499,8 +506,7 @@ export const projects: Project[] = [
     },
     cta: {
       label: "Read more",
-      href: "https://www.figma.com/deck/aXcuBTQNVp5nHMtlKUIjhe",
-      external: true,
+      href: "/projects/wifc-kits",
     },
   },
 ];

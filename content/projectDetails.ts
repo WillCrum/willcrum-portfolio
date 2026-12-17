@@ -359,4 +359,383 @@ export const projectDetails: Record<string, ArchiveDetail> = {
       },
     ],
   },
+  "wifc-kits": {
+    slug: "wifc-kits",
+    recognition: [],
+    blocks: [
+      {
+        type: "infoGrid",
+        items: [
+          {
+            label: "Team",
+            fields: [
+              {
+                label: "Design",
+                value: "Will Crum"
+              }
+            ]
+          },
+          {
+            label: "Background",
+            paragraph: "WIFC is a Brooklyn-based amateur adult soccer club that I joined in 2014. When membership grew, we needed new kits."
+          },
+          {
+            label: "Objective",
+            paragraph: "Produce **distinct home and away jerseys** within WIFC’s **established brand identity** for the club’s 5 teams."
+          },
+          {
+            label: "Process",
+            paragraph: "The away kits (white) were developed in 2023, the home kits (green) in 2025. Different vendors were used for each."
+          },
+          {
+            label: "Outcomes",
+            paragraph: "All kits were delivered as designed to all 5 teams and 140+ players... eventually."
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Sketching"
+      },
+      {
+        type: "paragraph",
+        text: "Graphic design projects always start in the sketchbook."
+      },
+      {
+        type: "image",
+        src: "/images/projects/wifc/sketch-desk.webp",
+        width: 2400,
+        height: 1350,
+        alt: "Sketchbook of green jersey concepts on a desk with coloured pencils"
+      },
+      {
+        type: "imageGrid",
+        columns: 4,
+        images: [
+          {
+            src: "/images/projects/wifc/sketch-1.webp",
+            width: 1600,
+            height: 1600,
+            alt: "Jersey sketch: pinstripe"
+          },
+          {
+            src: "/images/projects/wifc/sketch-2.webp",
+            width: 1599,
+            height: 1600,
+            alt: "Jersey sketch: chest band"
+          },
+          {
+            src: "/images/projects/wifc/sketch-3.webp",
+            width: 1599,
+            height: 1600,
+            alt: "Jersey sketch: wave pattern"
+          },
+          {
+            src: "/images/projects/wifc/sketch-4.webp",
+            width: 1599,
+            height: 1600,
+            alt: "Jersey sketch: collared, solid green"
+          },
+          {
+            src: "/images/projects/wifc/sketch-5.webp",
+            width: 1600,
+            height: 1600,
+            alt: "Jersey sketch: gold diagonal stripe"
+          },
+          {
+            src: "/images/projects/wifc/sketch-6.webp",
+            width: 1600,
+            height: 1599,
+            alt: "Jersey sketch: centre panel"
+          },
+          {
+            src: "/images/projects/wifc/sketch-7.webp",
+            width: 1600,
+            height: 1599,
+            alt: "Jersey sketch: gold with centre stripe"
+          },
+          {
+            src: "/images/projects/wifc/sketch-8.webp",
+            width: 1600,
+            height: 1600,
+            alt: "Jersey sketch: green pinstripe with collar"
+          },
+          {
+            src: "/images/projects/wifc/sketch-9.webp",
+            width: 1599,
+            height: 1600,
+            alt: "Jersey sketch: gold pinstripe"
+          },
+          {
+            src: "/images/projects/wifc/sketch-10.webp",
+            width: 1600,
+            height: 1600,
+            alt: "Jersey sketch: diagonal check"
+          },
+          {
+            src: "/images/projects/wifc/sketch-11.webp",
+            width: 1600,
+            height: 1009,
+            alt: "Jersey sketch: collar detail"
+          },
+          {
+            src: "/images/projects/wifc/sketch-12.webp",
+            width: 1600,
+            height: 925,
+            alt: "Jersey sketch: collar and sleeve studies"
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Inspiration"
+      },
+      {
+        type: "paragraph",
+        text: "In search of a timeless look, I flipped through my mood board of classic kits."
+      },
+      {
+        type: "imageGrid",
+        columns: 4,
+        images: [
+          {
+            src: "/images/projects/wifc/mood-1.webp",
+            width: 1291,
+            height: 1600,
+            alt: "Model in a blue long-sleeve Versailles jersey"
+          },
+          {
+            src: "/images/projects/wifc/mood-2.webp",
+            width: 1455,
+            height: 1600,
+            alt: "Blue and black striped Inter jersey on a hanger"
+          },
+          {
+            src: "/images/projects/wifc/mood-3.webp",
+            width: 1281,
+            height: 1600,
+            alt: "Models in Kappa Genoa jerseys"
+          },
+          {
+            src: "/images/projects/wifc/mood-4.webp",
+            width: 1284,
+            height: 1600,
+            alt: "Player in a red and white striped Philips jersey"
+          },
+          {
+            src: "/images/projects/wifc/mood-5.webp",
+            width: 1288,
+            height: 1600,
+            alt: "Model in a gold collared Kappa jersey"
+          },
+          {
+            src: "/images/projects/wifc/mood-6.webp",
+            width: 1061,
+            height: 1380,
+            alt: "Blue and yellow Boca Juniors jersey"
+          },
+          {
+            src: "/images/projects/wifc/mood-7.webp",
+            width: 1276,
+            height: 1600,
+            alt: "Man reading in a pale green Kappa sweatshirt"
+          },
+          {
+            src: "/images/projects/wifc/mood-8.webp",
+            width: 1598,
+            height: 1600,
+            alt: "Green and white striped Real Betis jersey"
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Mock-ups"
+      },
+      {
+        type: "paragraph",
+        text: "Final iterations are in Illustrator. I use presentations to get leadership consensus on important decisions, like evolutions to our crest and brand color palette."
+      },
+      {
+        type: "image",
+        src: "/images/projects/wifc/mockups-illustrator.webp",
+        width: 2400,
+        height: 1465,
+        alt: "Adobe Illustrator file with rows of home and away jersey mock-ups"
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/mockups-colors.webp",
+            width: 1920,
+            height: 1080,
+            alt: "Presentation slide comparing the club’s current palette with a brighter proposed green and gold"
+          },
+          {
+            src: "/images/projects/wifc/mockups-context.webp",
+            width: 1402,
+            height: 1081,
+            alt: "Presentation slide of context for the new home kit: team photo and reference jerseys"
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Away kit"
+      },
+      {
+        type: "paragraph",
+        text: "WIFC was looking fresh and clean in new away whites by 2023."
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/away-jog.webp",
+            width: 1366,
+            height: 1364,
+            alt: "Players jogging out in the white away kit"
+          },
+          {
+            src: "/images/projects/wifc/away-night.webp",
+            width: 1364,
+            height: 1366,
+            alt: "A match under evening light, WIFC in the away kit"
+          }
+        ]
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/away-huddle.webp",
+            width: 2400,
+            height: 1600,
+            alt: "Women’s team listening in the away kit"
+          },
+          {
+            src: "/images/projects/wifc/away-crest.webp",
+            width: 2400,
+            height: 1600,
+            alt: "Player smiling and holding up the front of the away jersey"
+          }
+        ]
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/away-walk.webp",
+            width: 2400,
+            height: 1351,
+            alt: "Four players walking across the pitch in the away kit"
+          },
+          {
+            src: "/images/projects/wifc/away-back.webp",
+            width: 2400,
+            height: 1351,
+            alt: "Back of the away jersey with number 22"
+          }
+        ]
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/away-celebrate.webp",
+            width: 2400,
+            height: 1600,
+            alt: "Players in the away kit celebrating"
+          },
+          {
+            src: "/images/projects/wifc/away-portrait.webp",
+            width: 2048,
+            height: 1366,
+            alt: "Player in the long-sleeve away kit"
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Home kit"
+      },
+      {
+        type: "paragraph",
+        text: "This design hit the field in 2025. It turns out that the women are better about getting photos taken. Who knew?"
+      },
+      {
+        type: "image",
+        src: "/images/projects/wifc/home-team.webp",
+        width: 2400,
+        height: 1600,
+        alt: "Women’s team photo in the green home kit, a bridge behind them"
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/home-backs.webp",
+            width: 1600,
+            height: 2400,
+            alt: "Players numbered 6 and 7 in the home kit"
+          },
+          {
+            src: "/images/projects/wifc/home-story.webp",
+            width: 816,
+            height: 1434,
+            alt: "Instagram story captioned “New kit check” showing the home jersey"
+          }
+        ]
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Bonus"
+      },
+      {
+        type: "paragraph",
+        text: "I designed the GK tops and team gear, too :)"
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/bonus-keeper.webp",
+            width: 2400,
+            height: 1600,
+            alt: "Goalkeeper in the pink goalkeeper top"
+          },
+          {
+            src: "/images/projects/wifc/bonus-tee.webp",
+            width: 2400,
+            height: 1600,
+            alt: "Player in the grey club T-shirt"
+          }
+        ]
+      },
+      {
+        type: "imagePair",
+        images: [
+          {
+            src: "/images/projects/wifc/bonus-friends.webp",
+            width: 1600,
+            height: 2400,
+            alt: "Outfield player and goalkeeper arm in arm"
+          },
+          {
+            src: "/images/projects/wifc/bonus-back.webp",
+            width: 1600,
+            height: 2400,
+            alt: "Club crest printed large on the back of a grey T-shirt"
+          }
+        ]
+      }
+    ]
+  },
 };

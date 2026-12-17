@@ -71,7 +71,7 @@ function Block({ block }: { block: ArchiveBlock }) {
   switch (block.type) {
     case "heading":
       return block.level === 2 ? (
-        <h2 className="max-w-[783px] text-2xl font-semibold tracking-[-0.2px] text-headline">
+        <h2 className="mt-[68px] max-w-[783px] text-2xl font-semibold tracking-[-0.2px] text-headline">
           {block.text}
         </h2>
       ) : (
